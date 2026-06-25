@@ -16,6 +16,8 @@
 - versioning support
 - static website hosting
 - backup and recovery
+- Lifecycle policy
+- diffrent storage class
 
 ## Amazon s3 (simple storage service) object storage service provided by aws 
 
