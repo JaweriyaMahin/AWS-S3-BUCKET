@@ -1,20 +1,24 @@
 # Amazon S3 Versioning
 
-S3 Versioning is a feature that keeps multiple versions of the same object in a bucket. It helps protect data from accidental deletion or accidental overwriting.
+To understand how S3 Versioning protects files from accidental overwrite or deletion.
 
-When Versioning is enabled, uploading the same file again creates a **new version** while the previous version remains stored.
+S3 Versioning is a feature that keeps multiple versions of the same 
+object in a bucket. It helps protect data from accidental deletion or accidental overwriting.
 
-### Version ID
+When Versioning is enabled, uploading the same file again
+creates a **new version** while the previous version remains stored.
+
+## Version ID
 
 Each version of an object has a unique Version ID. This allows us to identify and recover a specific older version of the file.
 
-### Delete Marker
+## Delete Marker
 
 When Versioning is enabled and an object is deleted, S3 usually creates a **Delete Marker** instead of permanently deleting the existing object versions. The Delete Marker becomes the current version and makes the object appear deleted.
 
 The previous versions are still available and can be recovered by deleting the Delete Marker.
 
-### Benefits
+## Benefits
 
 * Protects against accidental deletion
 * Protects against accidental overwriting
